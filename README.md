@@ -1,135 +1,106 @@
 <!--
   JAYZER RELATOR | PURPLE ROSE EDITION
-  GitHub: zereforuto
---><div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=9B5DE5&height=10" width="100%" alt="Purple rose stripe"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F5E9FF&height=2" width="100%" alt="Lavender stripe"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=D8A7FF&height=4" width="100%" alt="Soft lilac stripe"/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,60:54278F,100:140D20&height=200&section=header&reversal=false&fontAlignY=40" width="100%" alt="Purple rose header wave"/>
+  GitHub: https://github.com/zereforuto
+--><div align="center"><img
+  src="https://capsule-render.vercel.app/api?type=soft&color=0:EDE3F2,50:DDCBEA,100:F4E8EF&height=230&section=header&text=Jayzer%20Relator&fontSize=62&fontColor=604B70&font=Playfair%20Display&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20CREATIVE%20BUILDER&descSize=16&descAlignY=76&descColor=765F83"
+  width="100%"
+  alt="Jayzer Relator — Purple Rose theme"
+/>
 
+Growing ideas into thoughtful, useful experiences.
 
-<h1>🌹</h1><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=72&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=1100&height=130&lines=JAYZER+RELATOR" alt="Jayzer Relator"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&duration=1&pause=999999&color=F5E9FF&center=true&vCenter=true&repeat=false&width=1000&height=60&lines=FULL-STACK+DEVELOPER" alt="Full-stack developer"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=1&pause=999999&color=D8A7FF&center=true&vCenter=true&repeat=false&width=1000&height=40&lines=WEB+%C2%B7+MOBILE+%C2%B7+DESKTOP+%C2%B7+DATABASES+%C2%B7+UI%2FUX" alt="Specialties"/>
+🌹   WEB   ·   MOBILE   ·   DESKTOP   ·   DATABASES   ·   DESIGN   🌹
 
-
-
-<img src="https://img.shields.io/badge/IN_FULL_BLOOM-9B5DE5?style=for-the-badge&labelColor=21132E" height="40" alt="Full throttle"/>
-&nbsp;
-<img src="https://img.shields.io/badge/ROSES-BLOOMING-D8A7FF?style=for-the-badge&labelColor=21132E" height="40" alt="DRS open"/>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9B5DE5,100:D8A7FF&height=3" width="60%" alt="Violet to lavender divider"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2400&pause=700&color=9B5DE5&center=true&vCenter=true&width=1100&height=100&lines=GROW+WITH+PURPOSE.;CREATIVITY+IN+FULL+BLOOM.;CODE+WITH+PASSION.;EVERY+DETAIL+MATTERS.;DREAM.+CREATE.+BLOOM.;ROOTED+IN+CURIOSITY.;BUILD+SOMETHING+BEAUTIFUL." alt="Bloom quotes"/>
 <a href="https://github.com/zereforuto?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-9B5DE5?style=for-the-badge&logo=github&logoColor=white&labelColor=21132E" height="44" alt="Explore my work"/>
+  <img src="https://img.shields.io/badge/Explore_my_work-8E719F?style=flat-square&logo=github&logoColor=white" alt="Explore my work"/>
 </a>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=9B5DE5&height=6" width="80%" alt="Purple rose divider"/></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+ABOUT+ME" alt="About me"/>
-<img src="https://img.shields.io/badge/FULL--STACK_ENGINEER-9B5DE5?style=for-the-badge&labelColor=21132E" height="36" alt="Full-stack engineer"/>
 &nbsp;
-<img src="https://img.shields.io/badge/LEADERSHIP-D8A7FF?style=for-the-badge&labelColor=21132E" height="36" alt="Leadership"/></div>
-<div align="center">I'm a full-stack developer who enjoys building useful applications, designing intuitive interfaces, and turning ideas into working software.
+<a href="https://github.com/zereforuto">
+  <img src="https://img.shields.io/badge/Follow_my_journey-B99CBF?style=flat-square&logo=github&logoColor=white" alt="Follow my journey"/>
+</a></div>🌷 A little about me
+I'm a full-stack developer who enjoys building useful applications, designing intuitive interfaces, and turning ideas into working software.
 
-I bring strong leadership, a collaborative mindset, and a focus on continuous improvement. My goal is to build solutions that are practical, polished, and reliable.
-</div>
-<div align="center"><img src="https://img.shields.io/badge/01-WEB_DEVELOPMENT-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Web development"/>
-&nbsp;
-<img src="https://img.shields.io/badge/02-MOBILE_%26_DESKTOP-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Mobile and desktop development"/>
+I bring strong leadership, a collaborative mindset, and a focus on continuous improvement. I enjoy combining logic with creativity to make solutions that are practical, polished, and reliable.
+Rooted in curiosity. Growing through creativity. Building with purpose.
 
-
-<img src="https://img.shields.io/badge/03-DATABASE_SYSTEMS-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Database systems"/>
-&nbsp;
-<img src="https://img.shields.io/badge/04-UI%2FUX_DESIGN-D8A7FF?style=for-the-badge&labelColor=21132E" alt="UI and UX design"/>
-
-
-<img src="https://img.shields.io/badge/05-GRAPHIC_DESIGN-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Graphic design"/>
-&nbsp;
-<img src="https://img.shields.io/badge/06-ANIMATION_%26_GAMES-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Animation and game development"/>
-
-
-<img src="https://img.shields.io/badge/07-TEAM_LEADERSHIP-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Team leadership"/>
-&nbsp;
-<img src="https://img.shields.io/badge/08-ANTIGRAVITY_IDE-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Antigravity IDE"/></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+SKILLS+%26+TECHNOLOGY" alt="Skills and technology"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=9B5DE5&height=3" width="40%" alt="Violet divider"/></div><div align="center">🌹 FRONTEND ENGINEERING</div>
-<div align="center"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="34" alt="HTML5"/>
-&nbsp;
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="34" alt="CSS3"/>
-&nbsp;
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=21132E" height="34" alt="JavaScript"/>
-
-
-<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="34" alt="TypeScript"/>
-&nbsp;
-<img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="34" alt="React"/>
-&nbsp;
-<img src="https://img.shields.io/badge/NEXT.JS-21132E?style=for-the-badge&logo=nextdotjs&logoColor=white" height="34" alt="Next.js"/>
-
-
-<img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white" height="34" alt="Vite"/>
-&nbsp;
-<img src="https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" height="34" alt="Tailwind CSS"/></div>
-<div align="center">🌹 PROGRAMMING LANGUAGES</div>
-<div align="center"><img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" height="34" alt="Python"/>
-&nbsp;
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="34" alt="Java"/>
-
-
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="34" alt="C++"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" height="34" alt="PHP"/></div>
-<div align="center">🌹 MOBILE & DESKTOP SYSTEMS</div>
-<div align="center"><img src="https://img.shields.io/badge/FLUTTER-02569B?style=for-the-badge&logo=flutter&logoColor=white" height="34" alt="Flutter"/>
-&nbsp;
-<img src="https://img.shields.io/badge/DART-0175C2?style=for-the-badge&logo=dart&logoColor=white" height="34" alt="Dart"/>
-
-
-<img src="https://img.shields.io/badge/ELECTRON-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9" height="34" alt="Electron"/>
-&nbsp;
-<img src="https://img.shields.io/badge/NATIVE_APPLICATIONS-9B5DE5?style=for-the-badge&labelColor=21132E" height="34" alt="Native applications"/></div>
-<div align="center">🌹 DATABASES & BACKEND</div>
-<div align="center"><img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="34" alt="MySQL"/>
-&nbsp;
-<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="34" alt="PostgreSQL"/>
-
-
-<img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white" height="34" alt="SQLite"/>
-&nbsp;
-<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="34" alt="Microsoft SQL Server"/>
-
-
-<img src="https://img.shields.io/badge/SSMS-9B5DE5?style=for-the-badge&labelColor=21132E" height="34" alt="SQL Server Management Studio"/>
-&nbsp;
-<img src="https://img.shields.io/badge/SUPABASE-3FCF8E?style=for-the-badge&logo=supabase&logoColor=21132E" height="34" alt="Supabase"/>
-
-
-<img src="https://img.shields.io/badge/FIREBASE-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" height="34" alt="Firebase"/></div>
-<div align="center">🌹 DESIGN & GRAPHIC EDITING</div>
-<div align="center"><img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" height="34" alt="Figma"/>
-&nbsp;
-<img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="34" alt="Canva"/>
-
-
-<img src="https://img.shields.io/badge/ADOBE_PHOTOSHOP-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" height="34" alt="Adobe Photoshop"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PHOTOPEA-18A497?style=for-the-badge&logo=photopea&logoColor=white" height="34" alt="Photopea"/></div>
-<div align="center">🌹 ANIMATION & GAME DEVELOPMENT</div>
-<div align="center"><img src="https://img.shields.io/badge/ADOBE_ANIMATE-9999FF?style=for-the-badge&logo=adobeanimate&logoColor=21132E" height="34" alt="Adobe Animate"/>
-&nbsp;
-<img src="https://img.shields.io/badge/CONSTRUCT_3-00A8E8?style=for-the-badge&labelColor=21132E" height="34" alt="Construct 3"/></div>
-<div align="center">🌹 DEVELOPMENT TOOLS & PRODUCTIVITY</div>
-<div align="center"><img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" height="34" alt="Git"/>
-&nbsp;
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" height="34" alt="GitHub"/>
-
-
-<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" height="34" alt="Visual Studio Code"/>
-&nbsp;
-<img src="https://img.shields.io/badge/VISUAL_STUDIO-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" height="34" alt="Visual Studio"/>
-
-
-<img src="https://img.shields.io/badge/ANTIGRAVITY_IDE-9B5DE5?style=for-the-badge&labelColor=21132E" height="34" alt="Antigravity IDE"/>
-&nbsp;
-<img src="https://img.shields.io/badge/MICROSOFT_OFFICE-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" height="34" alt="Microsoft Office"/></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+MY+PROJECTS" alt="My projects"/>
-<a href="https://github.com/zereforuto?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-9B5DE5?style=for-the-badge&logo=github&logoColor=white&labelColor=21132E" height="40" alt="View all projects"/>
-</a></div><div align="center">PROJECT CATEGORY	ENGINEERING STACK
+🌿 What I bring to the table
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>✧ Development</strong><br/>
+      Building web, mobile, desktop, and database-driven applications.
+    </td>
+    <td width="50%" valign="top">
+      <strong>✧ Creative thinking</strong><br/>
+      Bringing ideas to life through UI/UX, graphic design, animation, and games.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>✧ Leadership</strong><br/>
+      Helping teams stay collaborative, organized, and focused on shared goals.
+    </td>
+    <td width="50%" valign="top">
+      <strong>✧ Continuous growth</strong><br/>
+      Exploring new tools and improving the quality of every project.
+    </td>
+  </tr>
+</table>🌸 Skills & technologies
+<p align="center">
+  <em>A collection of tools I use to build, design, and create.</em>
+</p>Frontend development
+<p>
+  <img src="https://img.shields.io/badge/HTML5-8F719F?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-8F719F?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-8F719F?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-8F719F?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-8F719F?style=flat-square&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-8F719F?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Vite-8F719F?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-8F719F?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>Programming languages
+<p>
+  <img src="https://img.shields.io/badge/Python-9A80AA?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-9A80AA?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-9A80AA?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/PHP-9A80AA?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+</p>Mobile & desktop development
+<p>
+  <img src="https://img.shields.io/badge/Flutter-A98DB8?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-A98DB8?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Electron-A98DB8?style=flat-square&logo=electron&logoColor=white" alt="Electron"/>
+  <img src="https://img.shields.io/badge/Native_Applications-A98DB8?style=flat-square" alt="Native applications"/>
+</p>Databases & backend
+<p>
+  <img src="https://img.shields.io/badge/MySQL-9A80AA?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-9A80AA?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLite-9A80AA?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/SQL_Server-9A80AA?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server"/>
+  <img src="https://img.shields.io/badge/SSMS-9A80AA?style=flat-square" alt="SQL Server Management Studio"/>
+  <img src="https://img.shields.io/badge/Supabase-9A80AA?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Firebase-9A80AA?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
+</p>Design & graphic editing
+<p>
+  <img src="https://img.shields.io/badge/Figma-BB9BC5?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+  <img src="https://img.shields.io/badge/Canva-BB9BC5?style=flat-square&logo=canva&logoColor=white" alt="Canva"/>
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-BB9BC5?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"/>
+  <img src="https://img.shields.io/badge/Photopea-BB9BC5?style=flat-square&logo=photopea&logoColor=white" alt="Photopea"/>
+</p>Animation & game development
+<p>
+  <img src="https://img.shields.io/badge/Adobe_Animate-C49FCB?style=flat-square&logo=adobeanimate&logoColor=white" alt="Adobe Animate"/>
+  <img src="https://img.shields.io/badge/Construct_3-C49FCB?style=flat-square" alt="Construct 3"/>
+</p>Development tools & productivity
+<p>
+  <img src="https://img.shields.io/badge/Git-8F719F?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-8F719F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-8F719F?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+  <img src="https://img.shields.io/badge/Visual_Studio-8F719F?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
+  <img src="https://img.shields.io/badge/Antigravity_IDE-8F719F?style=flat-square" alt="Antigravity IDE"/>
+  <img src="https://img.shields.io/badge/Microsoft_Office-8F719F?style=flat-square&logo=microsoftoffice&logoColor=white" alt="Microsoft Office"/>
+</p>🌺 Selected work
+<p align="center">
+  <em>Some of the areas I enjoy exploring and building in.</em>
+</p>Area	Tools & technologies
 Web applications	React · Next.js · TypeScript
 Mobile applications	Flutter · Dart
 Database systems	SQL Server · MySQL · PostgreSQL
@@ -141,83 +112,40 @@ Graphic design	Adobe Photoshop · Photopea
 Animation	Adobe Animate
 Game development	Construct 3
 Productivity	Microsoft Office
-
-<a href="https://github.com/zereforuto?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-D8A7FF?style=for-the-badge&logo=github&logoColor=21132E&labelColor=21132E" height="40" alt="Explore repositories"/>
-</a></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+GITHUB+STATISTICS" alt="GitHub statistics"/>
-<img width="65%" src="https://github-readme-stats.vercel.app/api?username=zereforuto&show_icons=true&hide_border=true&bg_color=160F22&title_color=9B5DE5&text_color=F5E9FF&icon_color=D8A7FF" alt="GitHub statistics"/>
-
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zereforuto&layout=compact&hide_border=true&bg_color=160F22&title_color=9B5DE5&text_color=F5E9FF" alt="Most used languages"/></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+ENGINEERING+FOCUS" alt="Engineering focus"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=9B5DE5&height=3" width="40%" alt="Violet divider"/>
-
-
-<table>
-<tr>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/01-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Focus 01"/>
-<br/><br/>
-<strong>FULL-STACK DEVELOPMENT</strong>
-<br/>
-Building responsive web applications and practical software solutions.
-</td>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/02-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Focus 02"/>
-<br/><br/>
-<strong>MOBILE & DESKTOP</strong>
-<br/>
-Exploring cross-platform apps, native applications, and desktop software.
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/03-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Focus 03"/>
-<br/><br/>
-<strong>DATABASE ENGINEERING</strong>
-<br/>
-Designing structured databases and connecting data to applications.
-</td>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/04-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Focus 04"/>
-<br/><br/>
-<strong>CREATIVE TECHNOLOGY</strong>
-<br/>
-Combining UI/UX, graphic design, animation, and game development.
-</td>
-</tr>
-</table>
-<img src="https://img.shields.io/badge/05-TEAM_LEADERSHIP-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Team leadership"/>
-&nbsp;
-<img src="https://img.shields.io/badge/06-CONTINUOUS_IMPROVEMENT-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Continuous improvement"/>
-
-
-<em>Focused on building useful projects, improving my skills, and delivering quality work — one project at a time.</em>
-<h2>🌹</h2></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+GROWTH+GOALS" alt="Growth goals"/>
-
-
-<img src="https://img.shields.io/badge/GOAL_01-ADVANCE_FULL--STACK_ENGINEERING-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Full-stack engineering"/>
-&nbsp;
-<img src="https://img.shields.io/badge/GOAL_02-BUILD_DATABASE_SYSTEMS-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Database systems"/>
-
-
-<img src="https://img.shields.io/badge/GOAL_03-EXPLORE_MOBILE_%26_DESKTOP-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Mobile and desktop development"/>
-&nbsp;
-<img src="https://img.shields.io/badge/GOAL_04-REFINE_UI%2FUX_DESIGN-D8A7FF?style=for-the-badge&labelColor=21132E" alt="UI and UX design"/>
-
-
-<img src="https://img.shields.io/badge/GOAL_05-LEVEL_UP_GRAPHIC_DESIGN_%26_ANIMATION-9B5DE5?style=for-the-badge&labelColor=21132E" alt="Graphic design and animation"/>
-&nbsp;
-<img src="https://img.shields.io/badge/GOAL_06-SHIP_STRONGER_PROJECTS-D8A7FF?style=for-the-badge&labelColor=21132E" alt="Portfolio projects"/></div><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=1&pause=999999&color=9B5DE5&center=true&vCenter=true&repeat=false&width=850&height=45&lines=%F0%9F%8C%B9+CONNECT+WITH+ME" alt="Connect with me"/>
-
-
+<p align="center">
+  <a href="https://github.com/zereforuto?tab=repositories">
+    <img src="https://img.shields.io/badge/Browse_all_repositories-9A80AA?style=flat-square&logo=github&logoColor=white" alt="Browse all repositories"/>
+  </a>
+</p>💜 GitHub at a glance
+<div align="center"><img
+  src="https://github-readme-stats.vercel.app/api?username=zereforuto&show_icons=true&hide_border=true&bg_color=00000000&title_color=9A80AA&text_color=8B7A95&icon_color=B99CBF"
+  width="49%"
+  alt="GitHub statistics"
+/>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=zereforuto&layout=compact&hide_border=true&bg_color=00000000&title_color=9A80AA&text_color=8B7A95"
+  width="40%"
+  alt="Most used languages"
+/>
+</div>🌱 What I'm growing toward
+- Deepening my full-stack engineering skills.
+- Building more useful database-driven applications.
+- Exploring better mobile and desktop experiences.
+- Refining my UI/UX and graphic design abilities.
+- Improving my animation and game development projects.
+- Becoming a stronger collaborator and team leader.
+<div align="center">🌹 Thanks for stopping by
+May every idea take root, every project blossom, and every line of code bring something meaningful to life.
 <a href="https://github.com/zereforuto">
-<img src="https://img.shields.io/badge/FOLLOW_THE_JOURNEY-9B5DE5?style=for-the-badge&logo=github&logoColor=white&labelColor=21132E" height="40" alt="Follow the journey"/>
+  <img src="https://img.shields.io/badge/Let's_connect-9A80AA?style=flat-square&logo=github&logoColor=white" alt="Let's connect"/>
 </a>
 
 
-<img src="https://img.shields.io/badge/BUILT_TO_CREATE-9B5DE5?style=for-the-badge&labelColor=21132E" height="36" alt="Built to create"/>
-&nbsp;
-<img src="https://img.shields.io/badge/INSPIRED_TO_GROW-D8A7FF?style=for-the-badge&labelColor=21132E" height="36" alt="Inspired to grow"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=soft&color=0:F4E8EF,50:DDCBEA,100:EDE3F2&height=115&section=footer"
+  width="100%"
+  alt="Soft lavender and rose footer"
+/>
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,50:3C175E,100:140D20&height=150&section=footer" width="100%" alt="Purple rose footer"/><img src="https://capsule-render.vercel.app/api?type=rect&color=9B5DE5&height=8" width="100%" alt="Bottom violet stripe"/></div>
+Made with care  ·  🌷
+</div>
