@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Jayzer Relator — Full-Stack Developer and Creative Builder">
+  <defs>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1198" height="318" rx="14" />
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090810" />
+      <stop offset="52%" stop-color="#110C20" />
+      <stop offset="100%" stop-color="#0A0812" />
+    </linearGradient>
+
+    <linearGradient id="topBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090810" stop-opacity="0" />
+      <stop offset="22%" stop-color="#6D28D9" />
+      <stop offset="55%" stop-color="#A855F7" />
+      <stop offset="78%" stop-color="#BE123C" />
+      <stop offset="100%" stop-color="#090810" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="65%" stop-color="#9D174D" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#D8D2EC" />
+    </linearGradient>
+
+    <radialGradient id="roseGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#881337" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#090810" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5B21B6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#090810" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="beam1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="beam2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BE123C" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#BE123C" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Faceted dark rose petal gradients -->
+    <linearGradient id="petalOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E1065" />
+      <stop offset="100%" stop-color="#170B2E" />
+    </linearGradient>
+
+    <linearGradient id="petalMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B21B6" />
+      <stop offset="100%" stop-color="#2B1055" />
+    </linearGradient>
+
+    <linearGradient id="petalInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#881337" />
+      <stop offset="55%" stop-color="#581C87" />
+      <stop offset="100%" stop-color="#2E1065" />
+    </linearGradient>
+
+    <linearGradient id="starCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E9D5FF" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7C3AED" stroke-width="0.6" stroke-opacity="0.08" />
+    </pattern>
+
+    <filter id="starGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 2.6px;
+      fill: #A78BFA;
+    }
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      letter-spacing: 3.5px;
+      fill: url(#nameGrad);
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16.5px;
+      font-weight: 400;
+      letter-spacing: 0.3px;
+      fill: #B8B2CC;
+    }
+    .chip-text {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      fill: #D8D2EC;
+    }
+    .meta-tag {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      fill: #6E658A;
+    }
+    @keyframes starPulse {
+      0%, 100% { opacity: 0.88; }
+      50% { opacity: 1; }
+    }
+    @keyframes subtleFloat {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.9; }
+    }
+    .star-main { animation: starPulse 4.5s ease-in-out infinite; }
+    .star-sub { animation: subtleFloat 5.5s ease-in-out infinite; }
+  </style>
+
+  <!-- Main obsidian card -->
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)" />
+
+    <!-- Stage spotlight beams -->
+    <polygon points="720,0 870,0 1090,320 910,320" fill="url(#beam1)" />
+    <polygon points="1090,0 1200,0 990,320 845,320" fill="url(#beam2)" />
+
+    <!-- Ambient glows -->
+    <circle cx="170" cy="70" r="260" fill="url(#leftGlow)" />
+    <circle cx="970" cy="160" r="215" fill="url(#roseGlow)" />
+
+    <!-- Top & bottom razor accent lines -->
+    <rect x="0" y="1" width="1200" height="2.5" fill="url(#topBarGrad)" />
+
+    <!-- Subtle architectural corner brackets -->
+    <path d="M 22 40 L 22 22 L 40 22" fill="none" stroke="#4C1D95" stroke-width="1.5" stroke-opacity="0.7" />
+    <path d="M 22 280 L 22 298 L 40 298" fill="none" stroke="#4C1D95" stroke-width="1.5" stroke-opacity="0.7" />
+    <path d="M 1178 40 L 1178 22 L 1160 22" fill="none" stroke="#881337" stroke-width="1.5" stroke-opacity="0.7" />
+    <path d="M 1178 280 L 1178 298 L 1160 298" fill="none" stroke="#881337" stroke-width="1.5" stroke-opacity="0.7" />
+
+    <!-- LEFT: Editorial developer header -->
+    <g transform="translate(64, 0)">
+      <!-- Eyebrow with mini starlight -->
+      <polygon points="6,64 8,69 13,71 8,73 6,78 4,73 -1,71 4,69" fill="#C4B5FD" />
+      <text x="24" y="75" class="eyebrow">FULL-STACK DEVELOPER  ·  CREATIVE BUILDER</text>
+
+      <!-- Bold Name -->
+      <text x="0" y="148" class="title">JAYZER RELATOR</text>
+
+      <!-- Accent bar + starlight node -->
+      <rect x="2" y="168" width="112" height="3" rx="1.5" fill="url(#accentRule)" />
+      <polygon points="128,163 130,168 135,169.5 130,171 128,176 126,171 121,169.5 126,168" fill="#E11D48" />
+      <line x1="143" y1="169.5" x2="290" y2="169.5" stroke="#2D2346" stroke-width="1" />
+
+      <!-- Concise tagline -->
+      <text x="2" y="206" class="subtitle">Engineering practical applications and sharp, intuitive interfaces.</text>
+
+      <!-- Domain chips -->
+      <g transform="translate(0, 232)">
+        <rect x="0" y="0" width="66" height="28" rx="4" fill="#151026" stroke="#36285A" stroke-width="1" />
+        <text x="33" y="18" text-anchor="middle" class="chip-text">WEB</text>
+
+        <rect x="76" y="0" width="84" height="28" rx="4" fill="#151026" stroke="#36285A" stroke-width="1" />
+        <text x="118" y="18" text-anchor="middle" class="chip-text">MOBILE</text>
+
+        <rect x="170" y="0" width="94" height="28" rx="4" fill="#151026" stroke="#36285A" stroke-width="1" />
+        <text x="217" y="18" text-anchor="middle" class="chip-text">DESKTOP</text>
+
+        <rect x="274" y="0" width="112" height="28" rx="4" fill="#151026" stroke="#36285A" stroke-width="1" />
+        <text x="330" y="18" text-anchor="middle" class="chip-text">DATABASES</text>
+
+        <rect x="396" y="0" width="86" height="28" rx="4" fill="#191024" stroke="#5E1D43" stroke-width="1" />
+        <text x="439" y="18" text-anchor="middle" class="chip-text">UI / UX</text>
+      </g>
+
+      <!-- Subtle handle watermark -->
+      <text x="2" y="290" class="meta-tag">@EISMANN21  //  DESIGN · CODE · SYSTEMS</text>
+    </g>
+
+    <!-- RIGHT: Geometric Dark Crystal Purple Rose + Hoshigan Starlight Emblem -->
+    <g transform="translate(970, 160)">
+      <!-- Architectural precision rings -->
+      <circle cx="0" cy="0" r="126" fill="none" stroke="#3B1D6E" stroke-width="1" stroke-dasharray="4 8" opacity="0.65" />
+      <circle cx="0" cy="0" r="108" fill="none" stroke="#2B1C47" stroke-width="1" />
+      <polygon points="0,-118 102,-59 102,59 0,118 -102,59 -102,-59" fill="none" stroke="#5B21B6" stroke-width="0.9" opacity="0.45" />
+
+      <!-- Sharp geometric obsidian rose leaves (diagonal framing) -->
+      <g stroke="#6D28D9" stroke-width="1" stroke-opacity="0.75" stroke-linejoin="miter">
+        <polygon points="0,-78 24,-104 0,-136 -24,-104" fill="#180D2F" transform="rotate(42)" />
+        <line x1="0" y1="-78" x2="0" y2="-136" stroke="#A78BFA" stroke-width="0.75" stroke-opacity="0.55" transform="rotate(42)" />
+        <polygon points="0,-78 24,-104 0,-136 -24,-104" fill="#180D2F" transform="rotate(222)" />
+        <line x1="0" y1="-78" x2="0" y2="-136" stroke="#A78BFA" stroke-width="0.75" stroke-opacity="0.55" transform="rotate(222)" />
+        <polygon points="0,-82 15,-100 0,-122 -15,-100" fill="#1D0B24" stroke="#9D174D" transform="rotate(132)" />
+        <polygon points="0,-82 15,-100 0,-122 -15,-100" fill="#1D0B24" stroke="#9D174D" transform="rotate(312)" />
+      </g>
+
+      <!-- Outer faceted obsidian-violet rose petals (6-fold sharp crystal geometry) -->
+      <g stroke="#7C3AED" stroke-width="1" stroke-opacity="0.7" stroke-linejoin="miter">
+        <polygon points="0,-96 28,-62 18,-22 0,-12 -18,-22 -28,-62" fill="url(#petalOuter)" transform="rotate(0)" />
+        <polygon points="0,-96 28,-62 18,-22 0,-12 -18,-22 -28,-62" fill="url(#petalOuter)" transform="rotate(60)" />
+        <polygon points="0,-96 28,-62 18,-22 0,-12 -18,-22 -28,-62" fill="url(#petalOuter)" transform="rotate(120)" />
+        <polygon points="0,-96 28,-62 18,-22 0,-12 -18,-22 -28,-62" fill="url(#petalOuter)" transform="rotate(180)" />
+        <polygon points="0,-96 28,-62 18,-22 0,-12 -18,-22 -28,-62" fill="url(#petalOuter)" transform="rotate(240)" />
+        <polygon points="0,-96 28,-62 18,-22 0,-12 -18,-22 -28,-62" fill="url(#petalOuter)" transform="rotate(300)" />
+      </g>
+
+      <!-- Mid royal-amethyst faceted petals (offset 30 deg) -->
+      <g stroke="#A78BFA" stroke-width="0.95" stroke-opacity="0.65" stroke-linejoin="miter">
+        <polygon points="0,-72 24,-42 13,-14 0,-8 -13,-14 -24,-42" fill="url(#petalMid)" transform="rotate(30)" />
+        <polygon points="0,-72 24,-42 13,-14 0,-8 -13,-14 -24,-42" fill="url(#petalMid)" transform="rotate(90)" />
+        <polygon points="0,-72 24,-42 13,-14 0,-8 -13,-14 -24,-42" fill="url(#petalMid)" transform="rotate(150)" />
+        <polygon points="0,-72 24,-42 13,-14 0,-8 -13,-14 -24,-42" fill="url(#petalMid)" transform="rotate(210)" />
+        <polygon points="0,-72 24,-42 13,-14 0,-8 -13,-14 -24,-42" fill="url(#petalMid)" transform="rotate(270)" />
+        <polygon points="0,-72 24,-42 13,-14 0,-8 -13,-14 -24,-42" fill="url(#petalMid)" transform="rotate(330)" />
+      </g>
+
+      <!-- Inner deep crimson-violet rose core (offset 15 deg) -->
+      <g stroke="#E11D48" stroke-width="0.9" stroke-opacity="0.65" stroke-linejoin="miter">
+        <polygon points="0,-46 16,-24 8,-6 0,-3 -8,-6 -16,-24" fill="url(#petalInner)" transform="rotate(15)" />
+        <polygon points="0,-46 16,-24 8,-6 0,-3 -8,-6 -16,-24" fill="url(#petalInner)" transform="rotate(75)" />
+        <polygon points="0,-46 16,-24 8,-6 0,-3 -8,-6 -16,-24" fill="url(#petalInner)" transform="rotate(135)" />
+        <polygon points="0,-46 16,-24 8,-6 0,-3 -8,-6 -16,-24" fill="url(#petalInner)" transform="rotate(195)" />
+        <polygon points="0,-46 16,-24 8,-6 0,-3 -8,-6 -16,-24" fill="url(#petalInner)" transform="rotate(255)" />
+        <polygon points="0,-46 16,-24 8,-6 0,-3 -8,-6 -16,-24" fill="url(#petalInner)" transform="rotate(315)" />
+      </g>
+
+      <!-- Dark velvet inner pupil disc (Hoshigan contrast ring) -->
+      <circle cx="0" cy="0" r="24" fill="#0B0914" stroke="#A855F7" stroke-width="1.2" />
+
+      <!-- Sharp 4-Point Hoshigan Starlight Core -->
+      <g class="star-main" filter="url(#starGlow)">
+        <!-- Secondary diagonal glint -->
+        <polygon points="0,-24 4,-4 24,0 4,4 0,24 -4,4 -24,0 -4,-4" fill="#C4B5FD" opacity="0.65" transform="rotate(45)" />
+        <!-- Primary sharp 4-point star -->
+        <polygon points="0,-54 6.5,-6.5 54,0 6.5,6.5 0,54 -6.5,6.5 -54,0 -6.5,-6.5" fill="url(#starCore)" />
+        <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" />
+      </g>
+
+      <!-- Satellite starlight sparks -->
+      <polygon class="star-sub" points="-122,-94 -119.5,-86.5 -112,-84 -119.5,-81.5 -122,-74 -124.5,-81.5 -132,-84 -124.5,-86.5" fill="#C4B5FD" />
+      <polygon class="star-sub" points="126,76 128,81 133,83 128,85 126,90 124,85 119,83 124,81" fill="#E11D48" />
+    </g>
+  </g>
+
+  <!-- Outer crisp border -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="none" stroke="#2D2346" stroke-width="1.5" />
+</svg>

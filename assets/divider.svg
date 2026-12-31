@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation">
+  <defs>
+    <linearGradient id="divLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0" />
+      <stop offset="60%" stop-color="#6D28D9" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="divRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE123C" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#6D28D9" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <line x1="60" y1="14" x2="572" y2="14" stroke="url(#divLeft)" stroke-width="1.2" />
+  <line x1="628" y1="14" x2="1140" y2="14" stroke="url(#divRight)" stroke-width="1.2" />
+
+  <!-- Center geometric starlight node -->
+  <polygon points="600,4 602.5,11.5 610,14 602.5,16.5 600,24 597.5,16.5 590,14 597.5,11.5" fill="#C4B5FD" />
+  <polygon points="582,14 585,11 588,14 585,17" fill="#6D28D9" opacity="0.8" />
+  <polygon points="612,14 615,11 618,14 615,17" fill="#BE123C" opacity="0.8" />
+</svg>

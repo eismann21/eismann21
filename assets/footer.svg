@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-label="Jayzer Relator Footer">
+  <defs>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="1198" height="90" rx="12" />
+    </clipPath>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0812" />
+      <stop offset="50%" stop-color="#130D24" />
+      <stop offset="100%" stop-color="#0A0812" />
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0812" stop-opacity="0" />
+      <stop offset="28%" stop-color="#6D28D9" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="72%" stop-color="#BE123C" />
+      <stop offset="100%" stop-color="#0A0812" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="footGlow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#881337" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0A0812" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .foot-main {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2.4px;
+      fill: #E2DFF0;
+    }
+    .foot-sub {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1.6px;
+      fill: #8E84AD;
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="92" fill="url(#footBg)" />
+    <ellipse cx="600" cy="92" rx="420" ry="60" fill="url(#footGlow)" />
+    <rect x="0" y="89.5" width="1200" height="2.5" fill="url(#footLine)" />
+
+    <!-- Left & right sharp geometric lines -->
+    <line x1="60" y1="46" x2="310" y2="46" stroke="#2D2346" stroke-width="1" />
+    <line x1="890" y1="46" x2="1140" y2="46" stroke="#2D2346" stroke-width="1" />
+    <polygon points="324,46 328,42 332,46 328,50" fill="#6D28D9" />
+    <polygon points="868,46 872,42 876,46 872,50" fill="#BE123C" />
+
+    <!-- Center starlight & signature -->
+    <polygon points="600,14 602,20 608,22 602,24 600,30 598,24 592,22 598,20" fill="#C4B5FD" />
+    <text x="600" y="51" text-anchor="middle" class="foot-main">PRECISION IN CODE · IMPACT ON STAGE</text>
+    <text x="600" y="72" text-anchor="middle" class="foot-sub">JAYZER RELATOR  ·  GITHUB.COM/EISMANN21</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="90" rx="12" fill="none" stroke="#2D2346" stroke-width="1.5" />
+</svg>
